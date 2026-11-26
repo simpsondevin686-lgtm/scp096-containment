@@ -1,4 +1,4 @@
-# SCP-096 Containment
+# SCP-096 Containment (This game is in early development and may contain lots of bugs.)
 
 ## How to Play
 
